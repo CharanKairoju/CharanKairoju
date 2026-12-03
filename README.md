@@ -1,136 +1,121 @@
-<h1 align="center">
-  Hi there! I'm Charan Kairoju
-  <img src="https://img.shields.io/badge/verified-true-blue?style=flat-square&logo=github&label=He/Him" alt="Verification Badge" height="28"/>
-</h1>
+<div align="center"><img src="assets/hero.svg" width="100%" alt="Charan Kairoju | Applied AI Engineer, AI Agents and Systems Engineering"/><p>
+  <a href="https://linkedin.com/in/charankairoju"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+  <a href="mailto:charankairoju@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail" alt="Email"/></a>
+  <a href="https://github.com/CharanKairoju"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+</p><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=48E5C2&center=true&vCenter=true&width=850&lines=Applied+AI+%26+Agent+Systems;Voice+AI+%7C+RAG+%7C+Workflow+Orchestration;Backend+Engineering+%7C+Cloud+%26+Infrastructure;Turning+models+into+systems+people+can+use" alt="Typing headline"/></div>whoami
+I'm Charan Kairoju, an engineering-minded AI builder focused on the space where LLMs, agents, APIs, and infrastructure meet.
+
+I like taking an idea beyond a notebook: shaping the workflow, integrating services, building the backend, containerizing it, and thinking through how it behaves when deployed.
+- 🧠 Applied AI: LLM applications, RAG, agent workflows, evaluation
+- 🎙️ Conversational systems: voice agents, IVR, telephony and speech integrations
+- ⚙️ Backend: Python, REST APIs, integrations and service-oriented design
+- ☁️ Platform: Docker, Kubernetes, cloud deployment, monitoring
+- 🧱 Systems: virtualization, storage, networking and observability
+Currently interested in: Applied AI Engineer, AI Engineer, Agent Engineer and Forward Deployed Engineer opportunities.
+<p align="center">
+  <img src="assets/divider.svg" width="100%" alt=""/>
+</p>Featured engineering
+<table>
+<tr>
+<td width="50%" valign="top">🎧 Kodryx · Voice AI & IVR
+Conversational voice systems and the engineering around them: telephony, orchestration, APIs, RAG and evaluation.
+
+Areas explored
+- ElevenLabs and Twilio integrations
+- n8n workflow orchestration
+- LangGraph RAG and DeepEval
+- Dockerized application services
+<a href="https://github.com/CharanKairoju?tab=repositories">Explore repositories ↗</a>
+</td>
+<td width="50%" valign="top">🗄️ ServerOS · Storage & Infrastructure
+A lab-scale storage and infrastructure platform built around virtualized Ubuntu nodes and shared storage.
+
+Architecture themes
+- ZFS and iSCSI-backed storage
+- NFS and SMB access
+- FastAPI management surface
+- Prometheus and Grafana observability
+- HA concepts with Corosync/Pacemaker
+<a href="https://github.com/CharanKairoju?tab=repositories">Explore repositories ↗</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">🧭 Agent & RAG workflows
+Building useful agentic systems with retrieval, tools, orchestration and evaluation rather than treating an LLM call as the whole application.
+
+Focus
+- LangGraph
+- Retrieval and tool routing
+- Evaluation with DeepEval
+- API and workflow integration
+</td>
+<td width="50%" valign="top">🛡️ SightGuard AI
+Computer-vision project direction using detection models and a FastAPI service layer.
+
+Focus
+- Object detection workflows
+- Model/API integration
+- Practical serving patterns
+</td>
+</tr>
+</table>Project links above point to the repository index because exact public repository URLs should be added only after confirming which projects are public. Replace each link with its direct repo/demo URL when ready.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/DevOps-⚡️ElectricOps-blueviolet?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IoT-%F0%9F%9A%80%20Cloud%20Connected-brightgreen?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Web3-%F0%9F%A7%A1%20Blockchained-9cf?style=for-the-badge&logo=ethereum&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AI/ML-%F0%9F%A4%96%20IntelligentOps-red?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Data%20Science-%F0%9F%93%88%20Data%20Wizard-orange?style=for-the-badge&logo=python&logoColor=white"/>
-</p>
-
+  <img src="assets/architecture.svg" width="100%" alt="Engineering approach: user experience, agent and application orchestration, model and tool integrations, APIs and services, deployment and observability"/>
+</p>How I think about building AI products
+<details>
+<summary><b>01 · Experience & interaction</b></summary>Voice, chat, dashboard or API. Start with the actual user workflow and what a successful interaction means.
+</details><details>
+<summary><b>02 · Orchestration & application logic</b></summary>
+Stateful workflows, tools, routing, guardrails, retries and clear boundaries between deterministic code and model decisions.
+</details><details>
+<summary><b>03 · Models & integrations</b></summary>
+LLMs, speech services, retrieval, external APIs and data sources. Keep integrations replaceable and observable.
+</details><details>
+<summary><b>04 · Delivery & operations</b></summary>
+Containerization, deployment, logging, monitoring, evaluation and failure handling. A demo is the beginning, not the finish line.
+</details>Toolbelt
+<div align="center">AI & orchestration
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-1C1C1C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DeepEval-4B8BBE?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+Backend & application engineering
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+Infrastructure & delivery
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
+Data & ML
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/></div><p align="center">
+  <img src="assets/divider.svg" width="100%" alt=""/>
+</p>GitHub activity
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=CharanKairoju&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CharanKairoju&layout=compact&hide_border=true&theme=transparent&hide=html,css" alt="Top languages"/><img src="https://github-readme-streak-stats.herokuapp.com?user=CharanKairoju&theme=transparent&hide_border=true" alt="Contribution streak"/><img src="https://raw.githubusercontent.com/CharanKairoju/CharanKairoju/output/github-contribution-grid-snake.svg" alt="Contribution snake"/></div>A little about me
+- 🎓 B.Tech in Data Science, Anurag University
+- 🧩 I enjoy connecting AI workflows with the software and infrastructure that make them useful.
+- 🛠️ I learn best by building, testing, breaking, and improving real systems.
+- 🌏 Based in India; open to remote and international opportunities.
+Let's build something useful
+If you're working on AI agents, voice systems, applied AI, or products that need an engineer comfortable across the stack, I'd love to connect.
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=CharanKairoju&color=blue&style=flat-square" alt="Profile Views" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3500&pause=1000&color=00F7EF&background=00203A&center=true&vCenter=true&width=600&lines=Clouds%2C+Code%2C+Coffee%2C+and+Curiosity.;Open+to+Collabs+and+Internships!;Let%E2%80%99s+build+something+awesome+%F0%9F%9A%80"/>
-</p>
-
----
-
-## 🚀 About Me & My Journey
-
-> _“Powered by curiosity, caffeine, and cloud credits.”_
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/70382532/138322189-2db8df52-9dcb-40a0-88a8-c365466bd33d.gif" alt="New GIF" width="500"/>
-</p>
-
-I’m **Charan Kairoju** — a Data Science student at Anurag University on a mission to connect the dots between **DevOps, IoT, Cloud, and Web3**, one electric idea at a time. I love building scalable, open-source-powered systems and occasionally automating my coffee breaks.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/halfrost/halfrost/master/icons/header_.png" alt="Programming Setup" width="500"/>
-</p>
-
----
-
-## 👨‍💻 Tech Stack
-
-## 🧠 Programming Languages  
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  ![Java](https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=java&logoColor=white)  ![C](https://img.shields.io/badge/-C-00599C?style=for-the-badge&logo=c&logoColor=white) 
-## 🌐 Web Technologies & Frameworks  
-![HTML](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)  ![CSS](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)  ![TailwindCSS](https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)  ![React](https://img.shields.io/badge/-React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)  ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Flask](https://img.shields.io/badge/-Flask-000000?style=for-the-badge&logo=flask&logoColor=white) 
-## 📱 Mobile Development  
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)  
-
-## 🛠 Tools & Platforms  
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)  ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)  
-
-## 📚 Libraries & APIs  
-![BeautifulSoup](https://img.shields.io/badge/-BeautifulSoup-4B8BBE?style=for-the-badge&logo=python&logoColor=white)  ![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)  ![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-## 🗄 Database Technologies  
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/-Firebase_DB-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)  ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)  
-
-### 🔧 Others
-REST APIs, Responsive Web Design, Data Scraping, Machine Learning, Model Deployment, N8N, Conversational AI, IVR Design, Unified API, MPC Servers
-
-
----
-
-## 📈 GitHub Activity & Stats
-
-### 🗓️ My GitHub Activity
-<p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=CharanKairoju&show_icons=true&theme=dark&include_all_commits=true&count_private=true" 
-         alt="Charan's GitHub Stats" 
-         style="margin-bottom: 10px;" 
-         />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CharanKairoju&layout=compact&theme=dark&hide=html" 
-         alt="Charan's Top Languages" 
-         style="margin-bottom: 10px;" 
-         />
-    <br> 
-    <img src="https://raw.githubusercontent.com/CharanKairoju/CharanKairoju/output/github-contribution-grid-snake-dark.svg" 
-         alt="Snake animation Contribution Graph" 
-         />
-</p>
-
----
-
-## 🏅 Certifications & Soft Skills
-
-### 🏆 Certifications
-- **AWS** Cloud Practitioner, DevOps Tools, and Solutions Architect Simulations
-- **NVIDIA** Jetson Nano AI
-- **Blockchain** Basics (University at Buffalo)
-- **Data Viz** (Python, Matplotlib, Plotly)
-- **Cybersecurity** (Cisco), **Prompt Engineering** (Google Cloud)
-_See my [LinkedIn](https://www.linkedin.com/in/charankairoju) for the full badge collection 🏅_
-
-### 🤝 Soft Skills
-I bring a balanced mix of technical and professional abilities:
-- **Team Collaboration** 🧑‍💻
-- **Problem Solving** 💡
-- **Strategic Planning** 🗺️
-- **Communication** 📢
-- **Leadership** 👑
-
----
-
-## 😂 Fun Facts & Techy Quirks
-
-<p align="center">
-  <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b" width="400">
-<br><br>
-</p>
-
-* If (sleep < 6h) \{ coffee++; \} ☕ **(Powered by caffeine!)**
-* I speak fluent Python 🐍, with a strong accent in YAML.
-* Can deploy a Kubernetes cluster faster than I can find my lost USB stick. 🚀
-* Blockchain enthusiast ⛓️, but my wallet is still mostly testnet.
-* Once tried to automate my coffee machine with IoT... now my kitchen beeps at 3am. 🤖 **(Whoops!)**]
----
-
-## 👋 Let’s Connect!
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/charankairoju/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  <a href="mailto:charankairoju@gmail.com?subject=Let's%20build%20something">
+    <img src="https://img.shields.io/badge/Let's%20Talk-Email%20Me-48E5C2?style=for-the-badge&logo=gmail&logoColor=111111" alt="Email Charan"/>
   </a>
-  <a href="mailto:charankairoju@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-email-ff4b2b?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  <a href="https://linkedin.com/in/charankairoju">
+    <img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
   </a>
-</p>
-
-<div align="center">
-  
-  ### Show some ❤️ by starring ⭐ your favorite repositories!
-     
+</p><div align="center">
+  <sub>Curiosity in. Useful systems out. ⚡</sub>
 </div>
-
----
